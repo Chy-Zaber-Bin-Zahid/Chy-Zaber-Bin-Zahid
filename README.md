@@ -52,14 +52,6 @@
     <img src="https://cdn.simpleicons.org/shadcnui/000000" alt="shadcn/ui" width="40" height="40"/>
   </picture>
 </td>
-<td>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/radixui/FFFFFF">
-    <img src="https://cdn.simpleicons.org/radixui/161618" alt="radix ui" width="40" height="40"/>
-  </picture>
-</td>
-<td><img src="https://cdn.simpleicons.org/greensock/88CE02" alt="gsap" width="40" height="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/threejs/threejs-original.svg" alt="threejs" width="40" height="40"/></td>
 <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="vite" width="40" height="40"/></td>
 <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original-wordmark.svg" alt="bootstrap" width="40" height="40"/></td>
 <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/></td>
