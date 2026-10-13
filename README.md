@@ -7,7 +7,7 @@
 - 🧠 Associate Software Engineer @ [FIGLAB](https://figlab.io/)
 - 🎓 B.Sc. in Computer Science [(CS)](https://www.bracu.ac.bd/academics/departments/computer-science-and-engineering/bachelor-science-computer-science/cs) @ [BRAC University](https://www.bracu.ac.bd/)
 - ⚙️ 1.5+ years of professional experience across **Next.js, Laravel, and MERN**, with a focus on **LLM integration, RAG, and AI agents**
-- 🤖 AI-assisted development with **Claude Code, Codex, Cursor, and Conductor**
+- 🤖 AI-assisted development with **Claude Code, Codex, Gemini, Cursor, and Conductor**
 - 🌍 Open source: merged fixes in the **NestJS**, **Laravel**, and **Astro** frameworks, plus contributions to GitProfile and more ([see below](#-open-source-contributions))
 - 🌐 Portfolio: [zaber47.vercel.app](https://zaber47.vercel.app)
 - 📫 [chowdhury.zaber.bin.zahid@gmail.com](mailto:chowdhury.zaber.bin.zahid@gmail.com)
@@ -117,6 +117,12 @@
 </td>
 <td>
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/deepseek-color.png">
+    <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/deepseek-color.png" alt="deepseek" width="40" height="40"/>
+  </picture>
+</td>
+<td>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/ollama.png">
     <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/ollama.png" alt="ollama" width="40" height="40"/>
   </picture>
@@ -138,6 +144,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/codex-color.png">
     <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/codex-color.png" alt="codex" width="40" height="40"/>
+  </picture>
+</td>
+<td>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/gemini-color.png">
+    <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/gemini-color.png" alt="gemini" width="40" height="40"/>
   </picture>
 </td>
 <td>
