@@ -41,7 +41,6 @@
 <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/></td>
 <td><img src="https://user-images.githubusercontent.com/958486/218346783-72be5ae3-b953-4dd7-b239-788a882fdad6.svg" alt="zustand" width="40" height="40"/></td>
 <td><img src="https://cdn.simpleicons.org/reactquery/FF4154" alt="tanstack query" width="40" height="40"/></td>
-<td><img src="https://cdn.simpleicons.org/reacthookform/EC5990" alt="react hook form" width="40" height="40"/></td>
 <td><img src="https://cdn.simpleicons.org/zod/3E67B1" alt="zod" width="40" height="40"/></td>
 </tr>
 <tr>
@@ -83,8 +82,6 @@
 <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/></td>
 <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" alt="prisma" width="40" height="40"/></td>
 <td><img src="https://cdn.simpleicons.org/drizzle/C5F74F" alt="drizzle orm" width="40" height="40"/></td>
-<td><img src="https://cdn.simpleicons.org/typeorm/FE0803" alt="typeorm" width="40" height="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongoose/mongoose-original.svg" alt="mongoose" width="40" height="40"/></td>
 </tr>
 </table>
 
