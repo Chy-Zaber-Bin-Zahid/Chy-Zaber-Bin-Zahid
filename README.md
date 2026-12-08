@@ -8,7 +8,7 @@
 - 🎓 B.Sc. in Computer Science [(CS)](https://www.bracu.ac.bd/academics/departments/computer-science-and-engineering/bachelor-science-computer-science/cs) @ [BRAC University](https://www.bracu.ac.bd/)
 - ⚙️ 1.5+ years of professional experience across **Next.js, Laravel, and MERN**, with a focus on **LLM integration, RAG, and AI agents**
 - 🤖 AI-assisted development with **Claude Code, Codex, Gemini, Cursor, and Conductor**
-- 🌍 Open source: merged fixes in the **NestJS**, **Laravel**, and **Astro** frameworks, plus contributions to GitProfile and more ([see below](#-open-source-contributions))
+- 🌍 Open source: merged fixes in **Valkey** and the **NestJS**, **Laravel**, and **Astro** frameworks, plus contributions to GitProfile and more ([see below](#-open-source-contributions))
 - 🌐 Portfolio: [zaber47.vercel.app](https://zaber47.vercel.app)
 - 📫 [chowdhury.zaber.bin.zahid@gmail.com](mailto:chowdhury.zaber.bin.zahid@gmail.com)
 
@@ -225,6 +225,9 @@ Architected a RAG chatbot on Cloudflare Vectorize for context-aware semantic sea
 ### 🌍 Open Source Contributions
 
 Pull requests merged into projects I don't own.
+
+**Valkey** · [valkey-io/valkey](https://github.com/valkey-io/valkey) <img src="https://img.shields.io/github/stars/valkey-io/valkey?style=flat&label=%E2%98%85" alt="Valkey stars" height="18"/> · [PR #4792](https://github.com/valkey-io/valkey/pull/4792) · merged into `unstable` · Dec 2026
+Fixed protocol error logs cutting off the query buffer sample at the first null byte. The sample was built with `%s` formatting, which stops at `\0`, so binary data such as a corrupted replication stream from a primary lost everything after it in the WARNING log. It now uses `sdscatrepr()`, which respects the buffer length and escapes binary bytes, the same approach the query buffer limit log already takes. Added a regression test that fails without the fix. Merged by Madelyn Olson.
 
 **NestJS** · [nestjs/nest](https://github.com/nestjs/nest) <img src="https://img.shields.io/github/stars/nestjs/nest?style=flat&label=%E2%98%85" alt="NestJS stars" height="18"/> · [PR #17780](https://github.com/nestjs/nest/pull/17780) · merged into `master` · Sep 2026
 Fixed `ParseDatePipe` throwing "Nest can't resolve dependencies" at bootstrap when passed by class, the form the docs use for every built-in pipe. It was the only pipe whose `options` argument lacked `@Optional()`, so the injector failed before the `= {}` default could apply. Added the decorator, widened `options` to `protected` to match its sibling pipes, and added regression tests. Merged by Kamil Myśliwiec.
