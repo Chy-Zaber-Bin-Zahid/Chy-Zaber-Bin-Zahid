@@ -6,7 +6,7 @@
 
 - 🧠 Associate Software Engineer @ [FIGLAB](https://figlab.io/)
 - 🎓 B.Sc. in Computer Science [(CS)](https://www.bracu.ac.bd/academics/departments/computer-science-and-engineering/bachelor-science-computer-science/cs) @ [BRAC University](https://www.bracu.ac.bd/)
-- ⚙️ 1.5+ years of professional experience across **Next.js, Laravel, and MERN**, with a focus on **LLM integration, RAG, and AI agents**
+- ⚙️ 2+ years of professional experience across **Next.js, Laravel, and MERN**, with a focus on **LLM integration, RAG, and AI agents**
 - 🤖 AI-assisted development with **Claude Code, Codex, Gemini, Cursor, and Conductor**
 - 🌍 Open source: merged fixes in **Valkey** and the **NestJS**, **Laravel**, and **Astro** frameworks, plus contributions to GitProfile and more ([see below](#-open-source-contributions))
 - 🌐 Portfolio: [zaber47.vercel.app](https://zaber47.vercel.app)
