@@ -208,6 +208,11 @@
 
 <h3 align="left">🚀 Featured Projects</h3>
 
+**Age of Kingdom — Medieval Strategy Game in the Browser** · [Play](https://age-of-kingdom.pages.dev) · [Trailer](https://zaber47.vercel.app/age-of-kingdom-trailer.mp4)
+A weekend hobby project, built to see what Claude Code can do: an original real-time strategy game, inspired by Age of Empires II, which I played growing up. Friends can play it together online, right in the browser, on a computer or a phone. Plain JavaScript and HTML5 Canvas with no game engine; one deterministic simulation runs in a Web Worker for solo play and on Cloudflare Workers + Durable Objects for online matches, all on the free plan. Four story campaigns with 20 missions, 12 languages with voices (ElevenLabs), and art rendered from 3D models in Blender.
+
+<a href="https://age-of-kingdom.pages.dev"><img src="img/age-of-kingdom.jpg" alt="Age of Kingdom: two late-game armies clash" width="640"/></a>
+
 **Klasio — AI-powered LMS** · [Live Site](https://klasio.com/)
 Built reusable content blocks for a custom Next.js page builder and designed a nested drag-and-drop architecture with automatic unique ID generation for conflict-free JSON serialization. Migrated Laravel Blade views to React with Inertia.js for SPA-like navigation, and contributed to Laravel APIs and business logic.
 
